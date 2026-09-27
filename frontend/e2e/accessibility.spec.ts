@@ -9,7 +9,7 @@ test('Acessibilidade WCAG A/AA: cardápio, modal, login e dashboard',async({page
   await page.getByRole('button',{name:'Adicionar Classic da casa',exact:true}).click();await audit('modal-produto');await page.keyboard.press('Escape');await expect(page.getByRole('dialog')).toHaveCount(0)
   await page.goto('/login');await expect(page.getByRole('button',{name:'Entrar na operação'})).toBeEnabled();await audit('login')
   const env=fs.readFileSync('../backend/.env','utf8'),password=process.env.E2E_MANAGER_PASSWORD||env.match(/^BOOTSTRAP_PASSWORD=(.*)$/m)?.[1]?.trim()||''
-  await page.getByLabel('Usuário',{exact:true}).fill('gerente');await page.getByLabel('Senha',{exact:true}).fill(password);await page.getByRole('button',{name:'Entrar na operação'}).click();await expect(page).toHaveURL(/\/app$/);await expect(page.getByRole('heading',{name:/Olá,/})).toBeVisible();await audit('dashboard')
+  await page.getByLabel('Usuário',{exact:true}).fill('gerente');await page.getByLabel('Senha',{exact:true}).fill(password);await page.getByRole('button',{name:'Entrar na operação'}).click();await expect(page).toHaveURL(/\/app\/gestao$/);await expect(page.getByRole('heading',{name:/Olá,/})).toBeVisible();await audit('dashboard')
   fs.writeFileSync('../docs/accessibility.json',JSON.stringify(reports,null,2))
   expect(reports.flatMap(r=>r.violations.map((v:any)=>({id:v.id,targets:v.nodes.map((n:any)=>n.target)})))).toEqual([])
 })

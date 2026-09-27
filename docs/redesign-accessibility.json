@@ -1,0 +1,18 @@
+[
+  {
+    "route": "/app",
+    "violations": []
+  },
+  {
+    "route": "/app/novo",
+    "violations": []
+  },
+  {
+    "route": "/app/mesas",
+    "violations": []
+  },
+  {
+    "route": "/app/cozinha",
+    "violations": []
+  }
+]
