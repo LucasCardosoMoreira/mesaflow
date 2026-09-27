@@ -26,4 +26,10 @@ Não foram copiados dados inventados, temperatura da chapa, tempo médio não ca
 - Teste adicional de acessibilidade passou (4,6 s): cardápio, modal de produto, login e dashboard gerencial, sem violações detectadas.
 - Uma rolagem horizontal inicialmente identificada no cardápio móvel foi corrigida com limites dos filhos do grid e rolagem interna das categorias. O teste usa nomes únicos para não confundir pedidos de execuções anteriores.
 
-Os testes usam dados fictícios e deixam seus pedidos no histórico. Nenhuma cobrança real foi realizada. Resultados locais não equivalem a auditoria manual completa de acessibilidade ou certificação em dispositivos físicos.
+## Verificação da publicação em 27/09/2026
+
+- Commit de implementação `c0438ba` publicado automaticamente pelo GitHub na Vercel, com estado READY.
+- Teste operacional executado em `https://mesaflow-kappa.vercel.app`: passou em 20,0 s. Incluiu autenticação, quatro telas nos três tamanhos, verificações Axe, comanda integrada e envio de pedido por mesa visto pela cozinha.
+- Capturas em `screenshots/redesign/` e `redesign-accessibility.json` foram atualizadas com essa execução online.
+
+Os testes usam dados fictícios e deixam seus pedidos no histórico. Nenhuma cobrança real foi realizada. Resultados automatizados não equivalem a auditoria manual completa de acessibilidade ou certificação em dispositivos físicos.
