@@ -117,3 +117,7 @@ Polling aproximadamente a cada 2 segundos nas telas operacionais; TanStack Query
 - [Capturas das interfaces](docs/screenshots).
 
 Para substituir o nome, configure `VITE_APP_NAME` no frontend e ajuste os títulos do manifest (`frontend/vite.config.ts`) e OpenAPI (`backend/app/main.py`). As imagens locais não dependem de serviços externos ou uploads no disco do backend.
+# Aplicação publicada
+
+Ambiente acadêmico de demonstração: https://mesaflow-kappa.vercel.app. Código salvo no repositório privado https://github.com/LucasCardosoMoreira/mesaflow. Detalhes de Neon, Vercel e testes externos em [docs/IMPLANTACAO_REAL.md](docs/IMPLANTACAO_REAL.md).
+

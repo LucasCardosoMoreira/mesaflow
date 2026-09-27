@@ -8,6 +8,7 @@ __pycache__/
 .env.*
 !.env.example
 .neon
+.cloud/
 *.tsbuildinfo
 r.json())
 .postgres/

@@ -1,0 +1,53 @@
+[
+  {
+    "usuario": "gerente",
+    "login": "OK",
+    "cookie_secure_httponly_samesite": "OK"
+  },
+  {
+    "usuario": "atendimento",
+    "login": "OK",
+    "cookie_secure_httponly_samesite": "OK",
+    "funcionarios_restritos": "403"
+  },
+  {
+    "usuario": "cozinha",
+    "login": "OK",
+    "cookie_secure_httponly_samesite": "OK",
+    "funcionarios_restritos": "403"
+  },
+  {
+    "usuario": "estoque",
+    "login": "OK",
+    "cookie_secure_httponly_samesite": "OK",
+    "funcionarios_restritos": "403"
+  },
+  {
+    "rota": "/api/health",
+    "status": 200
+  },
+  {
+    "rota": "/api/menu",
+    "status": 200
+  },
+  {
+    "rota": "/api/docs",
+    "status": 200
+  },
+  {
+    "rota": "/login",
+    "status": 200
+  },
+  {
+    "rota": "/app/mesas",
+    "status": 200
+  },
+  {
+    "rota": "/manifest.webmanifest",
+    "status": 200
+  },
+  {
+    "rota": "/sw.js",
+    "status": 200
+  }
+]

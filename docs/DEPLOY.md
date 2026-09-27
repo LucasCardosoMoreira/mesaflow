@@ -7,7 +7,7 @@ Configuração verificada contra documentação oficial em 27/09/2026:
 - [Rewrites](https://vercel.com/docs/routing/rewrites): encaminhamento a origem externa permite proxy da API.
 - [Conexões Neon](https://neon.com/docs/connect/connection-pooling): pooled para aplicação, direta para migrações.
 
-Não houve deploy nesta entrega. As configurações foram escritas e o build/migrations foram executados localmente; o comportamento da plataforma, domínio, cookies através do proxy, headers e cold start precisa ser conferido na implantação real.
+Implantação realizada em 27/09/2026: consulte [IMPLANTACAO_REAL.md](IMPLANTACAO_REAL.md) para URLs, ambientes e verificações externas. Este documento mantém as instruções reproduzíveis para novas implantações.
 
 ## 1. Banco
 
