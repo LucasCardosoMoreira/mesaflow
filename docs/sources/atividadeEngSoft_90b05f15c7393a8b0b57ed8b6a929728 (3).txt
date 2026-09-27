@@ -1,0 +1,44 @@
+ 
+Aluno  (s):  Lucas  Alves  de  Oliveira  /  Wesly  Santos  Silva   
+Cenário:  Locadora  de  Veículos  “Rápido  &  Seguro”    Tópico  1  -  Requisitos  Funcionais  e  Não-funcional   
+
+ 
+     
+
+ 
+  Tópico  2  -  Modelagem  do  Diagrama  do  Caso  de  Uso  (DCU)     
+    
+
+ 
+  Tópico  3  -  Modelagem  do  Diagrama  Entidade-Relacionamento  
+(DER)
+  
+         
+
+ 
+  Tópico  4  -  Identificação  das  Regras  de  Negócio             
+   Identificador     
+ Descrição  da  Regra  de  Negócio     
+   RN01     
+  Um  cliente  só  pode  efetuar  uma  locação  se  tiver  idade  >=  21  anos  e  possuir  CNH  válida  (não  vencida).     
+   RN02     
+   Um  veículo  com  status  "em  manutenção"  ou  "alugado"  não  pode  ser  reservado  ou  retirado.     
+   RN03     
+    A  quilometragem  excedente  é  cobrada  à  parte  se  o  total  de  km  rodados  na  locação  ultrapassar  a  franquia  diária  (ex:  100km/dia).  O  cálculo  é:  (kmFinal  -  kmInicial)  -  (dias  *  franquiaDiaria).     
+   RN04     
+O  valor  total  da  locação  deve  ser  pago  integralmente  no  ato  da  retirada  do  veículo.  Não  é  permitido  pagamento  parcelado.     
+   RN05     
+ 
+O
+ 
+sistema
+ 
+de
+ 
+monitoramento
+ 
+deve
+ monitorar  apenas  os  veículos  locados.  
+       
+ 
+Tópico  5  -  Descrição  dos  Casos  de  Uso  (Especificação)    

@@ -1,0 +1,13 @@
+{
+  "environment": "PostgreSQL local; FastAPI local; Chrome; dois contextos ativos",
+  "measured_at": "2026-09-27T18:17:05.845Z",
+  "samples_ms": [
+    2795,
+    2470,
+    1612,
+    2681,
+    1952
+  ],
+  "max_ms": 2795,
+  "target_ms": 3000
+}

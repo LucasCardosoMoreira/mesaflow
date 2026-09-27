@@ -1,0 +1,18 @@
+[
+  {
+    "name": "cardapio",
+    "violations": []
+  },
+  {
+    "name": "modal-produto",
+    "violations": []
+  },
+  {
+    "name": "login",
+    "violations": []
+  },
+  {
+    "name": "dashboard",
+    "violations": []
+  }
+]
